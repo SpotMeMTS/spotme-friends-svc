@@ -1,0 +1,14 @@
+DB_PASSWORD=Murambwi1!
+DB_USERNAME=root
+DB_URL=jdbc:mysql://localhost:3306/spotme_local?autoReconnect=true&useSSL=false
+DB_BEHAVIOR=update
+DB_DRIVER=com.mysql.cj.jdbc.Driver
+DB_DIALECT=org.hibernate.dialect.MySQLDialect
+JWT_SECRET_KEY=973609c91cddbde6c43a04ea0fd1af4250926ae3eb3a9f7e8794b993af009563
+DEV_URL=http://localhost:8080
+PROD_URL=https://rest.spot-me-app.com
+ORIGIN=http://localhost:8100
+GATE_WAY_URL=http://localhost:8083
+CUSTOM_PORT=8082
+CUSTOM_PORT_STR=8082
+TEST=TEST
