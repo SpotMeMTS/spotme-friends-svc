@@ -1,0 +1,25 @@
+app: spotme-friends-svc
+project: spotme
+stack: java
+sonar: true
+
+artifacts:
+  - 'target/*.jar'
+  - 'imageRef.properties'
+  - 'pipeline.properties'
+
+spinnaker: spotme-friends-svc
+
+environments:
+  - name: feature/
+    deploy: true
+    spinnaker:
+      pipeline: deploy-dev
+  - name: develop
+    deploy: true
+    spinnaker:
+      pipeline: deploy-dev
+  - name: master
+    deploy: true
+    spinnaker:
+      pipeline: deploy-prod
